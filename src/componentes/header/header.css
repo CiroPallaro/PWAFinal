@@ -1,0 +1,10 @@
+.site_header{
+    position: sticky;
+    top: 0;
+    display: flex;
+    background-color: rgb(58, 58, 58);
+    color: white;
+    justify-content: center;
+    gap: 1rem;
+    padding: 0.9rem 1.2rem;
+}

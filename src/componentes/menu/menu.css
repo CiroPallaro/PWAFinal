@@ -1,0 +1,22 @@
+.nav{
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 1rem;
+    justify-content: space-around;
+}
+.nav li a{
+    text-decoration: none;
+    color: inherit;
+    font-weight: 600;
+    font-size: 1.1rem;
+
+}
+.nav li:hover{
+    color: #e2b714;
+    text-decoration: underline;
+}
